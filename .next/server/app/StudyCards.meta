@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/StudyCards/layout,_N_T_/StudyCards/page,_N_T_/StudyCards"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/StudyCards/__PAGE__",
+    "/StudyCards",
+    "/_index",
+    "/_head"
+  ]
+}

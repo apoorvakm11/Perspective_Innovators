@@ -1,0 +1,13 @@
+{
+  "/About/page": "/About",
+  "/Stories/page": "/Stories",
+  "/Students/page": "/Students",
+  "/StudyCards/page": "/StudyCards",
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/auth/login/page": "/auth/login",
+  "/auth/signup/page": "/auth/signup",
+  "/contact/page": "/contact",
+  "/page": "/",
+  "/workshops/page": "/workshops"
+}
